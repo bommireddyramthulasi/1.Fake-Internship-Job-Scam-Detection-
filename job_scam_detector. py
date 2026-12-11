@@ -1,0 +1,32 @@
+
+def detect_job_scam(job_description):
+    scam_keywords = [
+        "registration fee",
+        "pay money",
+        "guaranteed job",
+        "no interview",
+        "urgent payment",
+        "processing fee"
+    ]
+
+    description = job_description.lower()
+
+    found_keywords = []
+
+    for word in scam_keywords:
+        if word in description:
+            found_keywords.append(word)
+
+    if found_keywords:
+        print("Warning: Suspicious Job Posting!")
+        print("Reason:", found_keywords)
+    else:
+        print("No suspicious keywords found.")
+        print("Please verify the company before applying.")
+
+
+print("JOB SCAM DETECTION SYSTEM")
+
+job = input("Enter job description: ")
+
+detect_job_scam(job)
