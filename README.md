@@ -55,3 +55,11 @@ def detect_fake_job():
 
 
 detect_fake_job()
+
+## Working Process
+
+1. User enters a job link and job description.
+2. The system checks suspicious words.
+3. AI analyzes the job description.
+4. The system identifies possible warning signs.
+5. The system displays the result and safety suggestions.
